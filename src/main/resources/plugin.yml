@@ -1,6 +1,6 @@
 name: CwWelcome
-version: '${version}'
-
-main: main
+main: xsythv.Main
+author: CodeWake
+version: '1'
 api-version: '26.3'
-load: POSTWORLD
+
